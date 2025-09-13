@@ -1,3 +1,2 @@
 # Final-Mac-Ozeti
-
-[Edit in StackBlitz next generation editor ⚡️](https://stackblitz.com/~/github.com/tulayozdmrrr/Final-Mac-Ozeti)
+Bu proje, iki basketbol takımı arasındaki maçı simüle eden bir JavaScript fonksiyonu sunar. Fonksiyon, her periyotta rastgele skorlar üretir ve her iki takımın skorlarını toplayarak maç sonucunu hesaplar. 4 periyot için ev sahibi takım ve deplasman takımının her bir periyot skoru rastgele belirlenir. Maç sonunda ise toplam skorlar karşılaştırılır ve kazanan takım ya da berabere durum sonucu belirtilir.
